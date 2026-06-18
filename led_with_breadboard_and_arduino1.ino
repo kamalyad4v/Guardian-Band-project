@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 #include <LiquidCrystal.h>
 
 LiquidCrystal lcd(7, 6, 10, 9, 3, 2);
@@ -24,10 +25,22 @@ void setup()
 
   lcd.setCursor(0, 1);
   lcd.print("Safe Mode");
+=======
+// C++ code
+//
+int animationspeed = 0;
+
+void setup()
+{
+  pinMode(LED_BUILTIN, OUTPUT);
+  pinMode(12, OUTPUT);
+  pinMode(11, OUTPUT);
+>>>>>>> eb4c630cf99bc38d8f098cd880a16cd06cefc0e9
 }
 
 void loop()
 {
+<<<<<<< HEAD
   if (digitalRead(SOS_BUTTON) == LOW)
   {
     digitalWrite(GREEN_LED, LOW);
@@ -56,4 +69,19 @@ void loop()
     lcd.setCursor(0, 1);
     lcd.print("Safe Mode");
   }
+=======
+  animationspeed = 100;
+  digitalWrite(LED_BUILTIN, HIGH);
+  delay(animationspeed); // Wait for animationspeed millisecond(s)
+  digitalWrite(LED_BUILTIN, LOW);
+  delay(animationspeed); // Wait for animationspeed millisecond(s)
+  digitalWrite(12, HIGH);
+  delay(animationspeed); // Wait for animationspeed millisecond(s)
+  digitalWrite(12, LOW);
+  delay(animationspeed); // Wait for animationspeed millisecond(s)
+  digitalWrite(11, HIGH);
+  delay(animationspeed); // Wait for animationspeed millisecond(s)
+  digitalWrite(11, LOW);
+  delay(animationspeed); // Wait for animationspeed millisecond(s)
+>>>>>>> eb4c630cf99bc38d8f098cd880a16cd06cefc0e9
 }
